@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Okaya">
+  <rect x="6" y="11" width="26" height="26" rx="13" fill="none" stroke="#1D4ED8" stroke-width="3"/>
+  <circle cx="19" cy="24" r="5.5" fill="#EA580C"/>
+  <text x="40" y="27" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="17" font-weight="800" fill="#1D4ED8" letter-spacing="0.8">OKAYA</text>
+  <text x="41" y="38" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#EA580C" letter-spacing="1">LITHIUM &amp; C10</text>
+</svg>

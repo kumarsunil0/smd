@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Rayzon Solar">
+  <polygon points="18,9 32,24 18,39 4,24" fill="#16A34A"/>
+  <circle cx="18" cy="24" r="5" fill="#FDE047"/>
+  <text x="40" y="25" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#0B3954" letter-spacing="0.4">RAYZON</text>
+  <text x="41" y="37" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700" fill="#15803D" letter-spacing="1.4">SOLAR</text>
+</svg>

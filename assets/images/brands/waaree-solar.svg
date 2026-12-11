@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Waaree Solar">
+  <circle cx="18" cy="24" r="13" fill="#F97316"/>
+  <path d="M10 18l3 13 5-8 5 8 3-13" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="26" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="16" font-weight="800" fill="#0A2D6E" letter-spacing="0.4">WAAREE</text>
+  <text x="39" y="38" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700" fill="#EA580C" letter-spacing="1.2">SOLAR MODULES</text>
+</svg>

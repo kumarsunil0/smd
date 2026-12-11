@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Microtek">
+  <rect x="6" y="11" width="26" height="26" rx="6" fill="#D91E2A"/>
+  <path d="M12 29V19l7 6 7-6v10" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="27" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#1F2937" letter-spacing="0.3">MICROTEK</text>
+  <text x="40" y="38" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#D91E2A" letter-spacing="1">INVERTERS &amp; UPS</text>
+</svg>

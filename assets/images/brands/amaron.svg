@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Amaron">
+  <rect x="6" y="10" width="108" height="28" rx="6" fill="#16A34A"/>
+  <text x="60" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">AMARON</text>
+  <circle cx="128" cy="24" r="6" fill="#111827"/>
+  <path d="M128 20l-2 4.5h2l-0.5 3.5 2.5-4.5h-2z" fill="#4ADE80"/>
+  <text x="140" y="27" font-family="Inter,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#15803D">PRO</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Tata Power Solar">
+  <rect x="4" y="10" width="28" height="28" rx="7" fill="#1B4F9C"/>
+  <path d="M10 17h16v3.2h-6.2V31h-3.6V20.2H10z" fill="#FFFFFF"/>
+  <circle cx="27" cy="14" r="3" fill="#F59E0B"/>
+  <text x="40" y="23" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="13.5" font-weight="800" fill="#1B4F9C" letter-spacing="0.2">TATA POWER</text>
+  <text x="40" y="37" font-family="Inter,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0F766E" letter-spacing="1.4">SOLAR</text>
+</svg>

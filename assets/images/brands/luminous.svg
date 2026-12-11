@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="Luminous">
+  <circle cx="19" cy="24" r="13" fill="#1E3A8A"/>
+  <path d="M20 14l-6 11h5l-2 9 7-11h-5z" fill="#FBBF24"/>
+  <text x="39" y="26" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="15" font-weight="800" fill="#1E3A8A" letter-spacing="0.3">LUMINOUS</text>
+  <text x="40" y="38" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="700" fill="#D97706" letter-spacing="1.1">SOLAR POWER</text>
+</svg>
